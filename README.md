@@ -1,13 +1,15 @@
 
 # Hi, I'm Elizabeth Abuah
 
-### SOC Analyst | Web Developer
+### SOC Analyst | Web Developer | Founder of Estikeep
 
-I am a SOC Analyst and Web Developer with a passion for defensive security, modern web technologies and building functional digital solutions.
+I am a SOC Analyst, Web Developer and SaaS Founder with a passion for defensive security, modern web technologies and building meaningful digital products.
 
 My focus in security operations includes threat detection, security monitoring, log analysis, incident investigation and digital evidence analysis.
 
 As a Web Developer, I build responsive websites, interactive web applications and SaaS products with an emphasis on functionality, user experience, performance and security.
+
+I am also the Founder of Estikeep, an emerging SaaS platform designed to transform client management and ongoing client care within the beauty, skincare and aesthetics industry.
 
 ---
 
@@ -34,6 +36,16 @@ As a Web Developer, I build responsive websites, interactive web applications an
 - Authentication and database integration
 - Web animations and motion design
 - Website deployment and optimization
+
+### SaaS & Product Development
+
+- SaaS product strategy
+- Product ideation and development
+- User experience and interface design
+- Database architecture
+- User authentication and onboarding
+- Scalable application development
+- AI automation exploration
 
 ---
 
@@ -67,6 +79,44 @@ As a Web Developer, I build responsive websites, interactive web applications an
 | Development Tools | Git, GitHub, Node.js, npm |
 | Deployment | Vercel |
 | Development Practices | Component-Based Architecture, Performance Optimization, Accessibility |
+
+---
+
+## Founder & SaaS Development
+
+### ESTIKEEP
+
+**Founder | Product Developer**
+
+*Beautifully Connected Care.*
+
+Estikeep is an emerging B2B2C SaaS platform designed for beauty professionals, skincare specialists, aestheticians, beauty studios, spas and aesthetics clinics.
+
+The platform aims to bridge the gap between professionals and their clients beyond appointments by providing a centralized digital workspace for personalized care, communication and client management.
+
+**Product Vision:**
+
+To empower beauty and skincare professionals with intuitive digital tools that strengthen client relationships, streamline workflows and improve continuity of care.
+
+**Planned Core Features:**
+
+- Professional and business dashboards
+- Personalized client portals
+- Client onboarding and management
+- QR code and invitation-based onboarding
+- Personalized skincare routines
+- Client progress tracking
+- Routine adherence monitoring
+- Client check-ins and follow-ups
+- Appointment-related communication
+- Subscription-based professional workspaces
+- Future AI-powered workflow automation
+
+**Tech Stack:**
+
+Next.js, TypeScript, Tailwind CSS, Supabase, PostgreSQL
+
+**Current Status:** Active Development
 
 ---
 
@@ -146,13 +196,14 @@ A premium skincare website featuring minimalist design, interactive product show
 
 ## Currently Building & Exploring
 
-- Scalable SaaS applications
+- Estikeep SaaS platform
+- Scalable software applications
 - AI-powered applications
 - AI automation and workflow integrations
 - Security automation
 - SIEM deployment and configuration
 - Threat hunting and detection engineering
-- Interactive web experiences
+- Interactive digital experiences
 - Secure web application development
 
 ---
@@ -164,7 +215,8 @@ A premium skincare website featuring minimalist design, interactive product show
 - Threat Detection
 - Incident Response
 - Web Development
-- SaaS Development
+- SaaS Entrepreneurship
+- Product Development
 - AI Automation
 - Application Security
 
