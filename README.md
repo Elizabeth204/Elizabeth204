@@ -160,7 +160,7 @@ An interactive creative agency portfolio featuring bold typography, immersive an
 
 **Tech Stack:** Next.js, TypeScript, Tailwind CSS, GSAP, Motion, Lenis, Formspree
 
-[Live Website](https://offgrid-studio-umber.vercel.app) | [Source Code](https://github.com/Elizabeth204/offgrid-studio)
+[Live Website](https://offgrid-studio-umber.vercel.app) 
 
 ### MAISON BELLE
 
